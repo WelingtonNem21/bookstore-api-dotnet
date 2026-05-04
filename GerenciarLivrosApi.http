@@ -1,0 +1,6 @@
+@GerenciarLivrosApi_HostAddress = http://localhost:5268
+
+GET {{GerenciarLivrosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

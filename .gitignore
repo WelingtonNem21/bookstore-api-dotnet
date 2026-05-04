@@ -1,0 +1,107 @@
+# =========================
+
+# Build
+
+# =========================
+
+bin/
+obj/
+out/
+
+# =========================
+
+# Visual Studio
+
+# =========================
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+
+# Rider / VS Code
+
+# =========================
+
+.idea/
+.vscode/
+*.code-workspace
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+logs/
+
+# =========================
+
+# Arquivos temporários
+
+# =========================
+
+*.tmp
+*.temp
+*.cache
+
+# =========================
+
+# Pacotes
+
+# =========================
+
+*.nupkg
+*.snupkg
+packages/
+
+# =========================
+
+# Banco de dados local
+
+# =========================
+
+*.mdf
+*.ldf
+
+# =========================
+
+# Publicação
+
+# =========================
+
+publish/
+wwwroot/dist/
+
+# =========================
+
+# Node (caso use frontend junto)
+
+# =========================
+
+node_modules/
+dist/
+build/
+
+# =========================
+
+# Secrets / Config sensível
+
+# =========================
+
+appsettings.Development.json
+appsettings.Local.json
+.env
+
+# =========================
+
+# Sistema operacional
+
+# =========================
+
+.DS_Store
+Thumbs.db
